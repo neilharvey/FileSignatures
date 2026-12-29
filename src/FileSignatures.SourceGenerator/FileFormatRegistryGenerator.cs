@@ -6,7 +6,7 @@ using Microsoft.CodeAnalysis;
 using Microsoft.CodeAnalysis.CSharp;
 using Microsoft.CodeAnalysis.CSharp.Syntax;
 
-namespace FileSignatures.Generators;
+namespace FileSignatures.SourceGenerator;
 
 [Generator(LanguageNames.CSharp)]
 public sealed class FileFormatRegistryGenerator : IIncrementalGenerator

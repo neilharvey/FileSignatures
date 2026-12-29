@@ -39,7 +39,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<ProjectReference Include="..\FileSignatures.Generator\FileSignatures.Generator.csproj"
+		<ProjectReference Include="..\FileSignatures.SourceGenerator\FileSignatures.SourceGenerator.csproj"
 						  OutputItemType="Analyzer"
 						  ReferenceOutputAssembly="false"
 						  PrivateAssets="all" />

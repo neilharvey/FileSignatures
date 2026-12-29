@@ -9,7 +9,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{D9653CFC-5
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FileSignatures", "src\FileSignatures\FileSignatures.csproj", "{52D4F79F-BB2C-46E9-9D27-59FF8DC9BD81}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FileSignatures.Generator", "src\FileSignatures.Generator\FileSignatures.Generator.csproj", "{7F9FC957-6E0C-4A74-B312-655A3B9A167A}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FileSignatures.SourceGenerator", "src\FileSignatures.SourceGenerator\FileSignatures.SourceGenerator.csproj", "{7F9FC957-6E0C-4A74-B312-655A3B9A167A}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FileSignatures.Tests", "test\FileSignatures.Tests\FileSignatures.Tests.csproj", "{5FE9AF07-5928-482E-9917-285956E7731C}"
 EndProject
