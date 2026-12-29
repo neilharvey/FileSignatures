@@ -38,4 +38,11 @@
 		<PackageReference Include="OpenMcdf" Version="3.1.4" />
 	</ItemGroup>
 
+	<ItemGroup>
+		<ProjectReference Include="..\FileSignatures.Generator\FileSignatures.Generator.csproj"
+						  OutputItemType="Analyzer"
+						  ReferenceOutputAssembly="false"
+						  PrivateAssets="all" />
+	</ItemGroup>
+
 </Project>

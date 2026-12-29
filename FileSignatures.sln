@@ -9,6 +9,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{D9653CFC-5
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FileSignatures", "src\FileSignatures\FileSignatures.csproj", "{52D4F79F-BB2C-46E9-9D27-59FF8DC9BD81}"
 EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FileSignatures.Generator", "src\FileSignatures.Generator\FileSignatures.Generator.csproj", "{7F9FC957-6E0C-4A74-B312-655A3B9A167A}"
+EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FileSignatures.Tests", "test\FileSignatures.Tests\FileSignatures.Tests.csproj", "{5FE9AF07-5928-482E-9917-285956E7731C}"
 EndProject
 Global
@@ -21,6 +23,10 @@ Global
 		{52D4F79F-BB2C-46E9-9D27-59FF8DC9BD81}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{52D4F79F-BB2C-46E9-9D27-59FF8DC9BD81}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{52D4F79F-BB2C-46E9-9D27-59FF8DC9BD81}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7F9FC957-6E0C-4A74-B312-655A3B9A167A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F9FC957-6E0C-4A74-B312-655A3B9A167A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F9FC957-6E0C-4A74-B312-655A3B9A167A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F9FC957-6E0C-4A74-B312-655A3B9A167A}.Release|Any CPU.Build.0 = Release|Any CPU
 		{5FE9AF07-5928-482E-9917-285956E7731C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{5FE9AF07-5928-482E-9917-285956E7731C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5FE9AF07-5928-482E-9917-285956E7731C}.Release|Any CPU.ActiveCfg = Release|Any CPU
@@ -31,6 +37,7 @@ Global
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{52D4F79F-BB2C-46E9-9D27-59FF8DC9BD81} = {A34CAB26-B589-4531-884B-E50BF89CCF2D}
+		{7F9FC957-6E0C-4A74-B312-655A3B9A167A} = {A34CAB26-B589-4531-884B-E50BF89CCF2D}
 		{5FE9AF07-5928-482E-9917-285956E7731C} = {D9653CFC-5C1F-4751-BE1E-B85EAAF73203}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution

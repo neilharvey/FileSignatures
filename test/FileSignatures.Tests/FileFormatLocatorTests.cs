@@ -35,5 +35,20 @@ namespace FileSignatures.Tests
             Assert.Equal(expectedGroup.Count, resultGroup.Count);
             Assert.True(expectedGroup.All(kv => resultGroup.TryGetValue(kv.Key, out int count) && count == kv.Value));
         }
+
+        [Fact]
+        public void LocatesFormatsInExternalAssemblyUsingReflection()
+        {
+            var result = FileFormatLocator.GetFormats(typeof(FileFormatLocatorTests).Assembly);
+
+            Assert.Contains(result, format => format.GetType() == typeof(TestFileFormat));
+        }
+
+        public sealed class TestFileFormat : FileFormat
+        {
+            public TestFileFormat() : base(new byte[] { 0x01 }, "application/test", ".test")
+            {
+            }
+        }
     }
 }
